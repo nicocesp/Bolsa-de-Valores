@@ -1,6 +1,6 @@
 package bolsa.vista;
 
-import bolsa.controlador.SimuladorBolsa;
+import bolsa.controlador.SimuladorBolsa.SimuladorBolsa;
 import bolsa.modelo.Inversor;
 
 import javax.swing.*;
